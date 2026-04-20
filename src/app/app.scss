@@ -1,0 +1,29 @@
+.field {
+    position: relative;
+    width: 400px;
+    height: 220px;
+    border: 1px solid #ccc;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  
+  .ball {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: crimson;
+    pointer-events: none;
+  }
+  
+  .second {
+    --mouse-x: 50%;
+    --mouse-y: 50%;
+  
+    background: radial-gradient(
+      circle at var(--mouse-x) var(--mouse-y),
+      rgba(255, 255, 255, 0.95),
+      rgba(60, 60, 60, 0.9) 120px,
+      rgba(20, 20, 20, 1) 220px
+    );
+  }
